@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscador de Alumnos</title>
+
+  <!-- Estilos de DataTables -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.5/css/jquery.dataTables.min.css">
+
+  <!-- jQuery y DataTables -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.5/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+  <h2>📘 Lista de Alumnos - Sexto Grado</h2>
+
+  <table id="tablaAlumnos" class="display">
+    <thead>
+      <tr>
+        <th>No.</th>
+        <th>Nombre del alumno</th>
+        <th>Grado</th>
+        <th>Maestro</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>ABURTO RAMIREZ LEON ISAIR</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>2</td><td>ACOSTA RANGEL NEIMAR ALEXANDER</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>3</td><td>ACOSTA ROMERO DANIEL SAID</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>4</td><td>ALEJANDRE HERNANDEZ JOANA</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>5</td><td>APARICIO BUSTOS EYMI AYLINNE</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>6</td><td>BELLO HERRERA JUSTIN ISAI</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>7</td><td>CHAZARO SANTES EDWIN</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>8</td><td>COBOS FLORES PARIS ALEXANDER</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>9</td><td>FLORES MACARIO JESSICA MADAI</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>10</td><td>FRANCISCO JUAREZ LUIS ANGEL</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>11</td><td>GARCIA PECINA DANYA PAOLA</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>12</td><td>GUANIPA ESTRADA JAVIER ALEJANDRO</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>13</td><td>GUERRA OCHOA IKER ALESSANDRO</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>14</td><td>HERNANDEZ ATANACIO RENATA YUNERY</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>15</td><td>JUAREZ SANTIAGO LAURA SAYAN</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>16</td><td>LAGOS HERNANDEZ NELLY YARETZI</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>17</td><td>LOPEZ JIMENEZ RENAN EDUARDO</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>18</td><td>LORENZO CASTRO BRAULIO NADIR</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>19</td><td>MARTINEZ RODRIGUEZ FATIMA MAYREN</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>20</td><td>MAYA LUCIANO JESUS ROBERTO</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>21</td><td>NAVA FRANCO SERGIO ENRIQUE</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>22</td><td>PATIÑO SANCHEZ CARLOS DUVIER</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>23</td><td>PEREZ MARIN ALEXIS URIEL</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>24</td><td>PRESAS MENDEZ RENATA DAENERYS</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>25</td><td>RAMIREZ GARCIA ANGELA GUADALUPE</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>26</td><td>RODRIGUEZ CRUZ CLAUDIA NAYELI</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>27</td><td>SANTIAGO DE LUNA ESTRELLA MONSERRAT</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>28</td><td>SERRA MEJIA MELANNY STEPHANIA</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>29</td><td>TORRES LOMA RICARDO</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>30</td><td>VAZQUEZ PEREZ NICOLE</td><td>SEXTO</td><td>ZAIRA</td></tr>
+      <tr><td>31</td><td>VILLAR ANDRADE KARIME</td><td>SEXTO</td><td>ZAIRA</td></tr>
+    </tbody>
+  </table>
+
+  <script>
+    $(document).ready(function () {
+      $('#tablaAlumnos').DataTable({
+        language: { url: '//cdn.datatables.net/plug-ins/1.13.5/i18n/es-ES.json' },
+        pageLength: 10 // muestra 10 por página
+      });
+    });
+  </script>
+</body>
+</html>
